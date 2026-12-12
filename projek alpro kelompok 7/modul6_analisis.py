@@ -1,9 +1,7 @@
 """
 MODUL 6: ANALISIS KOMPLEKSITAS & PENGUJIAN KINERJA EMPIRIS
-----------------------------------------------------------
 Menampilkan tabel teoretis Big-O (Waktu & Ruang) serta melakukan benchmark
 pengukuran waktu eksekusi nyata (dalam milidetik) mulai dari 100 paket CSV
-hingga ukuran benchmark sebelumnya: 500, 1000, 2000, dan 4000 data.
 """
 import math
 import random
@@ -217,6 +215,3 @@ def uji_kinerja():
         f"Rasio dan prediksi membandingkan n={daftar_ukuran[-1]} "
         f"dengan n={daftar_ukuran[0]}."
     )
-    print("Prediksi dihitung dari orde Big-O; hasil waktu dapat berbeda antar komputer.")
-    print("Linear Search diuji dengan kata yang tidak ditemukan (kasus terburuk).")
-    print("Hash Table memakai M=13 tetap; rasio aktual dipengaruhi distribusi kolisi dan overhead.")
