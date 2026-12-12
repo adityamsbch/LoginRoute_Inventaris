@@ -1,6 +1,5 @@
 """
 MODUL 4: MESIN PENCARIAN PAKET CEPAT (SEARCHING)
-------------------------------------------------
 Menyediakan dua metode pencarian paket:
 1. Linear Search : Mengecek data satu per satu (cocok untuk pencarian kata
                    di nama barang pada data yang belum terurut).
