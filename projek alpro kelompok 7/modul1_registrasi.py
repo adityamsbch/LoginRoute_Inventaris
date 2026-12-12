@@ -1,6 +1,5 @@
 """
 MODUL 1: ALUR PENERIMAAN PAKET & REPRESENTASI ALGORITMA
--------------------------------------------------------
 Menjalankan alur lengkap saat paket baru datang di dock penerimaan:
 1. Pemeriksaan kondisi fisik (Baik / Rusak)
 2. Input & validasi atribut (Nama, Kategori, Berat > 0, Expired Date valid)
