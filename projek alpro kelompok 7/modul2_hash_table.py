@@ -1,6 +1,5 @@
 """
 MODUL 2: STRUKTUR DATA CUSTOM HASH TABLE (Separate Chaining)
--------------------------------------------------------------
 Menyimpan dan mencari data paket berdasarkan kode barang (contoh: PKG-01)
 dalam waktu rata-rata konstan O(1). Tabrakan data (kolisi) ditangani
 dengan metode Separate Chaining, yaitu setiap slot menyimpan sebuah list.
