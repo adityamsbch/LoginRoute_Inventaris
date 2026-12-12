@@ -1,6 +1,5 @@
 """
 LOGIROUTE ENGINE - SMARTLOGISTICS HUB v1.0
-==========================================
 Program utama berbasis Command-Line Interface (CLI) yang menghubungkan
 6 modul algoritma:
 - Modul 1 (modul1_registrasi.py) : Registrasi & validasi paket baru
