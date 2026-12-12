@@ -1,6 +1,5 @@
 """
 MODUL 3: MANAJEMEN PRIORITAS & PENGURUTAN INVENTARIS (SORTING)
---------------------------------------------------------------
 Menyediakan tiga algoritma pengurutan untuk kebutuhan operasional gudang:
 1. Bubble Sort    : Mengurutkan berdasarkan berat paket (ringan -> berat).
 2. Selection Sort : Mengurutkan produk pangan/kesehatan berdasarkan tanggal
